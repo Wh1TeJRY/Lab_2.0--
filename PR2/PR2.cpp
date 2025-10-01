@@ -26,7 +26,7 @@ int main()
     cout << endl;
     cout << "z1 = " << z1 << endl; 
     cout << "z2 = " << z2 << endl; // Ква Ква
-    cout << "I love you all" << endl;
+    cout << "I love Bimber" << endl;
     cin.get();
     return 0;
 
